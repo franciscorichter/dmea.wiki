@@ -13,7 +13,7 @@ In order to test the capability in the estimation of the model parameters under
 
 ## Experiment #1 
 
-The table below shows estimations for different sets of trees with different parameters. The first 4 columns of the table shows the simulation parameters and the rest of the table on the right side shows estimations.  
+The table below shows estimations for different sets of trees with different parameters. The first 4 columns of the table shows the simulation parameters, the other columns corresponds to the 25, 50 and 75 percentiles of MLEs for each parameter.  
 
 
 | lambda | K  | crown age | mu  |   |       | lambda |      |       | mu   |      |       | K     |        |
