@@ -3,7 +3,7 @@
 On this ... 
 
 
-## Experiment 1 
+## Experiment #1 
 
 In order to test the simulation-estimation procedure we simulate 
 
