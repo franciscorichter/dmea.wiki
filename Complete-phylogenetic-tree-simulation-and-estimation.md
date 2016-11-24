@@ -1,11 +1,15 @@
 # Phylogenetic tree simulation 
 
-On this ... 
+In order to test the capability in the estimation of the model parameters under 
+ [this approach](http://rpubs.com/franciscorichter/229941) we perform two experiment. 
+1. On the first experiment we simulate 1000 phylogenetic trees using `phyl_sim()` function on `dmea` package. Then we estimate parameters using the following expression
+` subplex(par = c(8,0.175,0.9),fn = llik,n = st$n, E = st$E, t = st$t)$par`
+2. On the second experiment simulate phylogenetic trees using `dd_sim` function from `DDD` package. Then we estimate MLE in the same way as experiment 1. 
 
 
 ## Experiment #1 
 
-In order to test the simulation-estimation procedure we simulate 
+The table below shows estimations for different sets of trees with different parameters. The first 4 columns of the table shows the simulation parameters and the rest of the table on the right side shows estimations.  
 
 
 | lambda | K  | crown age | mu  |   |       | lambda |      |       | mu   |      |       | K     |        |
@@ -26,4 +30,12 @@ In order to test the simulation-estimation procedure we simulate
 |        |    |           | 0.1 |   | 0.72  | 0.80   | 0.91 | 0.09  | 0.10 | 0.11 | 38.72 | 39.89 | 40.98  |
 |        |    |           | 0.2 |   | 0.78  | 0.84   | 0.96 | 0.18  | 0.20 | 0.22 | 38.29 | 40.25 | 41.93  |
 |        |    |           | 0.4 |   | 0.79  | 0.90   | 1.00 | 0.38  | 0.40 | 0.43 | 31.40 | 37.38 | 43.89  |
+
+
+A visual overview of this table is shown in the plots below
+
+![](https://github.com/franciscorichter/Images/blob/master/complete%20phylo/lambda.png)
+![](https://github.com/franciscorichter/Images/blob/master/complete%20phylo/K.png)
+![](https://github.com/franciscorichter/Images/blob/master/complete%20phylo/mu.png)
+
 
