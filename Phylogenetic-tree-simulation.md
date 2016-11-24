@@ -1,3 +1,3 @@
 # Phylogenetic tree simulation 
 
-$a+3=b$
+\begin{equation} a+3=b \end{equation}
