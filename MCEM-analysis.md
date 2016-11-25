@@ -70,4 +70,22 @@ K:
 Min.    1st Qu.  Median   Mean    3rd Qu.    Max.    NA's 
 25.83   36.75    38.78    38.62   40.61      46.16    0
 ```
+### The code
 
+The code used for this exercise is the one below, 
+
+```{r}
+MLE = matrix(nrow=1000,ncol=3)
+RP = matrix(nrow=1000,ncol=3)
+init = c(4,0.175,1)
+for(j in 1:1000){
+  print(j)
+  st = sim_phyl(seed = round(runif(1,0,j*100)))
+  p <- subplex(par = c(8,0.175,0.9),fn = llik,n = st$n, E = st$E, t = st$t)$par
+  RP[j,] = p
+  sit = drop.fossil(st$newick)
+  sit = phylo2p(sit)
+  parsis = EM_phylo(bt=sit$t,init_par = init,n_trees=500,n_it=2,printpar = F)
+  MLE[j,]=parsis
+}
+```
