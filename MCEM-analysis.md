@@ -104,7 +104,7 @@ Min.    1st Qu.  Median   Mean    3rd Qu.    Max.    NA's
 ### Discussion 
 
 
-Even though we do not reach convergence on the MCEM algorithm it is pretty surprising that the results for the second iteration of the MCEM expressed on exercise 2 are as good as or slightly better than the ones obtained on Table 1 of [this paper](http://rspb.royalsocietypublishing.org/content/early/2011/10/12/rspb.2011.1439). Moreover, this is a general model with the potential to be used in a big variety of biological problems. 
+Even though we do not reach convergence on the MCEM algorithm it is pretty surprising that the results for the second iteration of the MCEM expressed on exercise 2 are as good as, or slightly better than, the ones obtained on [previous results](http://rspb.royalsocietypublishing.org/content/early/2011/10/12/rspb.2011.1439) (see Table 1). Moreover, this is a general model with the potential to be used in a big variety of biological problems. 
 
 The computational times is something pending on this analysis. 
 
