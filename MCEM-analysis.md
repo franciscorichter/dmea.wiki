@@ -17,7 +17,9 @@ Even though 0 es an attractor for the EM iterations, it seems that the EM algori
 ### Exercise 2. 
 
 We performed 560 simulations...
-Lambda:
+
+
+lambda:
 
 ```{r}
 > summary(MLE[,1])
@@ -25,7 +27,19 @@ Min.    1st Qu.  Median    Mean    3rd Qu.    Max.    NA's
 0.4966  0.6943   0.7783    0.8040  0.8850     2.0050   0 
 ```
 
+mu: 
+
+```{r}
+> summary(MLE[,3])
+Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+0.0361  0.0745  0.0900  0.0962  0.1092  0.3385   0 
+```
+
 K: 
 
-
+```{r}
+> summary((KK[,1]-KK[,3])/KK[,2])
+Min.    1st Qu.  Median   Mean    3rd Qu.    Max.    NA's 
+25.83   36.75    38.78    38.62   40.61      46.16    0
+```
 
