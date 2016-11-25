@@ -16,8 +16,13 @@ Even though 0 es an attractor for the EM iterations, it seems that the EM algori
 
 We performed 560 simulations...
 Lambda:
+
 `> summary(KK[,1])
+
    Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
  0.4966  0.6943  0.7783  0.8040  0.8850  2.0050     441 `
+
+K: 
+
 
 
