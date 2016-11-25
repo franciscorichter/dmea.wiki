@@ -1,5 +1,7 @@
 
-# The MCEM procedure described in this report (add link)... We can see in this page (add link) that the extinction rate is the one...
+# Introduction
+
+The MCEM procedure described in this report (add link)... We can see in this page (add link) that the extinction rate is the one...
 
 ## How the MCEM iterations looks like? 
 
@@ -19,7 +21,7 @@ Lambda:
 
 `> summary(KK[,1])
 
-   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's \n
  0.4966  0.6943  0.7783  0.8040  0.8850  2.0050     441 `
 
 K: 
