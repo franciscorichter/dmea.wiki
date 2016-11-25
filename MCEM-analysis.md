@@ -5,9 +5,31 @@ The MCEM procedure described in this report (add link)... We can see in this pag
 
 ## How the MCEM iterations looks like? 
 
-for the tree number seven we hace the following table (add table).
+for the tree (seed=7) we have the following table
 
-## Ok, the estimations for $\mu$ are biased and that makes 0 and atractor for extinction on the MCEM but... 
+| EM iteration | lambda | mu    | K      |
+|--------------|--------|-------|--------|
+| 1            | 4.000  | 1.000 | 17.143 |
+| 2            | 0.805  | 0.136 | 31.580 |
+| 3            | 0.783  | 0.080 | 37.704 |
+| 4            | 0.685  | 0.075 | 39.200 |
+| 5            | 0.616  | 0.071 | 39.798 |
+| 6            | 0.581  | 0.066 | 39.888 |
+| 7            | 0.584  | 0.062 | 39.323 |
+| 8            | 0.531  | 0.058 | 40.144 |
+| 9            | 0.561  | 0.053 | 38.961 |
+| 10           | 0.543  | 0.050 | 39.080 |
+| 11           | 0.521  | 0.046 | 39.228 |
+| 12           | 0.530  | 0.043 | 38.645 |
+| 13           | 0.529  | 0.040 | 38.370 |
+| 14           | 0.506  | 0.037 | 38.920 |
+
+What is happening here?. Well, if we keep iterating we will end with an extinction value of zero and a small speciation value. This is.... 
+
+Even though this is just one example (1 tree) and no general conclusions can be taken from it, 
+
+
+## Ok, the estimations for $\mu$ are biased and that makes 0 an attractor for extinction on the MCEM but... 
 
 Even though 0 es an attractor for the EM iterations, it seems that the EM algorithm is doing a decent job on the first iterations. By the way, it is well known that although the EM algorithm might be slow in convergence, it hace the nice property of going fast to a close neighborhood of the optimal value in the beginning. So, just as an exercise we performed simulations taking the first iterations of the MCEM algorithm. 
 
