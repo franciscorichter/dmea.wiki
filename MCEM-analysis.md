@@ -3,11 +3,11 @@
 
 The MCEM procedure described in this report (add link)... 
 
-A [previous experiment](https://github.com/franciscorichter/dmea/wiki/How-good-is-the-last-step-of-the-MCEM-procedure%3F) showed that although lambda and beta are unbiased and nice estimator, mu does not... 
+A [previous experiment](https://github.com/franciscorichter/dmea/wiki/How-good-is-the-last-step-of-the-MCEM-procedure%3F) showed that although lambda and beta are unbiased and nice estimators, mu is slightly biased. In order to analyze the consequences of this on the whole framework we will have a look on the MCEM algorithm in action. 
 
 ## How the MCEM iterations looks like? 
 
-for the tree (seed=7) we have the following table
+For the tree 7 (seed=7) we have the following table
 
 | EM iteration | lambda | mu    | K      |
 |--------------|--------|-------|--------|
@@ -26,19 +26,23 @@ for the tree (seed=7) we have the following table
 | 13           | 0.529  | 0.040 | 38.370 |
 | 14           | 0.506  | 0.037 | 38.920 |
 
-What is happening here?. Well, if we keep iterating we will end with an extinction value of zero and a small speciation value. This is.... 
+What is happening here?. Well, if we keep iterating we will end with an extinction value of zero and a small speciation value. The smaller mu is the less 'missing species' will simulate the reconstruction and the new mu will be even smaller. 
 
-Even though this is just one example (1 tree) and no general conclusions can be taken from it, 
+Even though this is just one example (1 tree) and no general conclusions can be taken from it, if we 'play' a little bit with the functions `phyl_sim` `rec_phyl` and `em_phylo` we will quickly realize that this is a common behavior in our framework...
 
 
 ## Ok, the estimations for $\mu$ are biased and that makes 0 an attractor for extinction on the MCEM but... 
 
-Even though 0 es an attractor for the EM iterations, it seems that the EM algorithm is doing a decent job on the first iterations. By the way, it is well known that although the EM algorithm might be slow in convergence, it hace the nice property of going fast to a close neighborhood of the optimal value in the beginning. So, just as an exercise we performed simulations taking the first iterations of the MCEM algorithm. 
+Even though 0 es an attractor for the EM iterations, it seems that the EM algorithm is doing a decent job on the first iterations. 
 
-### Exercise 1. (100 trees)
+By the way, it is well known that although the EM algorithm might be slow in convergence, it have the nice property of going fast to a close neighborhood of the optimal value during the first iterations. So, just as an exercise we performed simulations taking the first iterations of the MCEM algorithm. 
 
-We performed 157 simulations... 
+### Exercise 1.
 
+1. We performed 157 simulations of trees and drop extinct species
+2. we run an 1-iteration EM algorithm, with 100 reconstructed trees, and we store that value as the MLE. 
+
+The summaries of the parameters are described below:
 
 lambda:
 
@@ -68,7 +72,9 @@ Min.    1st Qu.  Median    Mean    3rd Qu.    Max.    NA's
 
 ### Exercise 2. (500 trees)
 
-We performed 560 simulations...
+1. We performed 560 simulations of trees and drop extinct species
+2. we run an 2-iteration EM algorithm, with 500 reconstructed trees each iteration, and we store the second iteration value as the MLE. 
+
 
 
 lambda:
@@ -83,8 +89,8 @@ mu:
 
 ```{r}
 > summary(MLE[,3])
-Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
-0.0361  0.0745  0.0900  0.0962  0.1092  0.3385   0 
+Min.    1st Qu.  Median   Mean    3rd Qu.  Max.    NA's 
+0.0361  0.0745   0.0900   0.0962  0.1092   0.3385   0 
 ```
 
 K: 
@@ -98,10 +104,9 @@ Min.    1st Qu.  Median   Mean    3rd Qu.    Max.    NA's
 ### Discussion 
 
 
-Even though we do not reach convergence on the MCEM algorithm it is pretty surprising that the results for the second iteration of the MCEM expressed on exercise 2 are actually better in the tested case than the ones obtained on Table 1 of [this paper](http://rspb.royalsocietypublishing.org/content/early/2011/10/12/rspb.2011.1439). Moreover, the adventages of this model are 
+Even though we do not reach convergence on the MCEM algorithm it is pretty surprising that the results for the second iteration of the MCEM expressed on exercise 2 are as good as or slightly better than the ones obtained on Table 1 of [this paper](http://rspb.royalsocietypublishing.org/content/early/2011/10/12/rspb.2011.1439). Moreover, this is a general model with the potential to be used in a big variety of biological problems. 
 
-1. general
-2. fast?
+The computational times is something pending on this analysis. 
 
 
 
