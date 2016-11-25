@@ -20,9 +20,9 @@ We performed 560 simulations...
 Lambda:
 
 ```{r}
-> summary(KK[,1])
-Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
-0.4966  0.6943  0.7783  0.8040  0.8850  2.0050   0 
+> summary(MLE[,1])
+Min.    1st Qu.  Median    Mean    3rd Qu.    Max.    NA's 
+0.4966  0.6943   0.7783    0.8040  0.8850     2.0050   0 
 ```
 
 K: 
