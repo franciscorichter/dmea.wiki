@@ -1,7 +1,9 @@
 
 # Introduction
 
-The MCEM procedure described in this report (add link)... We can see in this page (add link) that the extinction rate is the one...
+The MCEM procedure described in this report (add link)... 
+
+A [previous experiment](https://github.com/franciscorichter/dmea/wiki/How-good-is-the-last-step-of-the-MCEM-procedure%3F) showed that although lambda and beta are unbiased and nice estimator, mu does not... 
 
 ## How the MCEM iterations looks like? 
 
@@ -33,7 +35,7 @@ Even though this is just one example (1 tree) and no general conclusions can be 
 
 Even though 0 es an attractor for the EM iterations, it seems that the EM algorithm is doing a decent job on the first iterations. By the way, it is well known that although the EM algorithm might be slow in convergence, it hace the nice property of going fast to a close neighborhood of the optimal value in the beginning. So, just as an exercise we performed simulations taking the first iterations of the MCEM algorithm. 
 
-### Exercise 1. 
+### Exercise 1. (100 trees)
 
 We performed 157 simulations... 
 
@@ -64,7 +66,7 @@ Min.    1st Qu.  Median    Mean    3rd Qu.    Max.    NA's
 
 
 
-### Exercise 2. 
+### Exercise 2. (500 trees)
 
 We performed 560 simulations...
 
@@ -92,6 +94,17 @@ K:
 Min.    1st Qu.  Median   Mean    3rd Qu.    Max.    NA's 
 25.83   36.75    38.78    38.62   40.61      46.16    0
 ```
+
+### Discussion 
+
+
+Even though we do not reach convergence on the MCEM algorithm it is pretty surprising that the results for the second iteration of the MCEM expressed on exercise 2 are actually better in the tested case than the ones obtained on Table 1 of [this paper](http://rspb.royalsocietypublishing.org/content/early/2011/10/12/rspb.2011.1439). Moreover, the adventages of this model are 
+
+1. general
+2. fast?
+
+
+
 ### The code
 
 The code used for this exercise is the one below, 
