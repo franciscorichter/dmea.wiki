@@ -26,7 +26,7 @@ For the tree 7 (seed=7) we have the following table
 | 13           | 0.529  | 0.040 | 38.370 |
 | 14           | 0.506  | 0.037 | 38.920 |
 
-What is happening here?. Well, if we keep iterating we will end with an extinction value of zero and a small speciation value. The smaller mu is the less 'missing species' will simulate the reconstruction and the new mu will be even smaller. 
+What is happening here?. Well, if we keep iterating we will end with an extinction rate of zero and a small speciation rate. The smaller mu is, the less 'missing species' will simulate the reconstruction, and the next mu will be even smaller. 
 
 Even though this is just one example (1 tree) and no general conclusions can be taken from it, if we 'play' a little bit with the functions `phyl_sim` `rec_phyl` and `em_phylo` we will quickly realize that this is a common behavior in our framework...
 
