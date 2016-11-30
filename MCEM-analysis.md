@@ -5,7 +5,7 @@ The MCEM procedure described in [this report (not ready yet)](http://rpubs.com/f
 
 A [previous experiment](https://github.com/franciscorichter/dmea/wiki/How-good-is-the-last-step-of-the-MCEM-procedure%3F) showed that although lambda and beta are unbiased and nice estimators, mu is slightly biased. In order to analyze the consequences of this on the whole framework we will have a look on the MCEM algorithm in action. 
 
-For all the experiment below please keep in mind that the parameters used for the simulations were always lambda  = 0.8, mu = 0.1, K = 40.
+For all the experiment below please keep in mind that the parameters used for the simulations were always lambda  = 0.8, mu = 0.1, K = 40 under the [diversity-dependence model](http://rpubs.com/franciscorichter/229941).
 
  
 ## How the MCEM iterations looks like? 
