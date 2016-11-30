@@ -43,7 +43,7 @@ By the way, it is well known that although the EM algorithm might be slow in con
 ### Exercise 1.
 
 1. We performed 157 simulations of trees and drop extinct species
-2. we run an 1-iteration EM algorithm, with 100 reconstructed trees, and we store that value as the MLE. 
+2. We run an 1-iteration EM algorithm, with 100 reconstructed trees on the monte-carlo simulation, and we store that value as the MLE. 
 
 The summaries of the parameters are described below:
 
