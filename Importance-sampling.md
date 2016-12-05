@@ -1,6 +1,5 @@
-We are trying to 
+... we have it here [important sampling](http://rpubs.com/franciscorichter/231493)
 
-$a = 4+t$ and $$\sum f = 9$$
-
-but since it does not work yet we have it here [important sampling](http://rpubs.com/franciscorichter/231493)
-
+[lambda](https://github.com/franciscorichter/Images/blob/master/importancesampling/rsconnect/lambda.png)
+[beta](https://github.com/franciscorichter/Images/blob/master/importancesampling/rsconnect/beta.png)
+[mu](https://github.com/franciscorichter/Images/blob/master/importancesampling/rsconnect/mu.png)
