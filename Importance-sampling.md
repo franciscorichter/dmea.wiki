@@ -1,4 +1,4 @@
-... we have it here [important sampling](http://rpubs.com/franciscorichter/231493)
+We use this approach: [important sampling](http://rpubs.com/franciscorichter/231493)
 
 ![lambda](https://github.com/franciscorichter/Images/blob/master/importancesampling/rsconnect/lambda.png)
 
