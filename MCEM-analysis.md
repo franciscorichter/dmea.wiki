@@ -1,7 +1,7 @@
 
 # Introduction
 
-The MCEM procedure described in [this report (not ready yet)](http://rpubs.com/franciscorichter/230616) has a strong potential to be an efficient and general approach, however, as an approximation, it has some pros and cons which are important to analyze. 
+The MCEM procedure described in [this report](http://rpubs.com/franciscorichter/230616) has a strong potential to be an efficient and general approach, however, as an approximation, it has some pros and cons which are important to analyze. 
 
 A [previous experiment](https://github.com/franciscorichter/dmea/wiki/How-good-is-the-last-step-of-the-MCEM-procedure%3F) showed that although lambda and beta are unbiased and nice estimators, mu is slightly biased. In order to analyze the consequences of this on the whole framework we will have a look on the MCEM algorithm in action. 
 
