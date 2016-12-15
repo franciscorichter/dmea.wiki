@@ -1,3 +1,3 @@
-Understand extinction is not an easy task, mainly because we have very limited information about it.  Thus, for most taxa we have phylogenies with extant species only and we miss important information about extinction. However, it seems that even extant species contains some information about extincted species. This chapter is a space to store input that could be useful to quantify that information. 
+Understand extinction is not an easy task, mainly because we have very limited information about it.  Thus, for most taxa we have phylogenies with extant species only. However, it seems that even extant species contains some information about extincted species. This chapter is a space to store input that could be useful to quantify that information. 
 
 [The case of constant extinction rate](http://rpubs.com/franciscorichter/235473)
