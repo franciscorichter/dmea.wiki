@@ -1,9 +1,3 @@
-We use this approach: [important sampling](http://rpubs.com/franciscorichter/231493)
-
-![lambda](https://github.com/franciscorichter/Images/blob/master/importancesampling/rsconnect/lambda.png)
-
-![beta](https://github.com/franciscorichter/Images/blob/master/importancesampling/rsconnect/beta.png)
-![mu](https://github.com/franciscorichter/Images/blob/master/importancesampling/rsconnect/mu.png)
-
-
+First report: [importance sampling](http://rpubs.com/franciscorichter/231493)
+Second part: [importance sampling part 2](http://rpubs.com/franciscorichter/235473)
 
