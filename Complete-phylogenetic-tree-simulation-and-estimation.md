@@ -68,3 +68,6 @@ In the case of phylogenetic trees simulated using the `DDD` package we have the 
 # Conclusions 
 
 Given this two experiments we can see that the estimations are quite accurate and unbiased. This allows us to go further and develop a method for the incomplete phylogenetic trees (without extinct species) with the confidence that the complete likelihood is working properly. 
+
+# More results
+For more results please see the tables on ![this report](https://github.com/franciscorichter/Images/blob/master/Report_FranciscoRichter.pdf)
