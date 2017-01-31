@@ -73,4 +73,4 @@ Given this two experiments we can see that the estimations are quite accurate an
 For more results please see the tables on ![this report](https://github.com/franciscorichter/Images/blob/master/Report_FranciscoRichter.pdf)
 
 
-![this report](https://github.com/franciscorichter/Images/blob/master/Report_FranciscoRichter.pdf)
+https://github.com/franciscorichter/Images/blob/master/Report_FranciscoRichter.pdf
