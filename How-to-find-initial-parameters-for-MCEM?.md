@@ -1,6 +1,5 @@
 a really cretacean-era 1st approach 
-
-´´´{r}
+```{r}
 find_init(wt=wt)
 
 find_init <- function(wt){
@@ -18,4 +17,4 @@ find_init <- function(wt){
     lambda=0.1+0.15*(i-1)
   }
 }
-´´´
+```
