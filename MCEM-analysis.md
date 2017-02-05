@@ -1,4 +1,6 @@
+MCEM simulations can be found [here](http://rpubs.com/franciscorichter/247263)
 
+******************
 # Introduction
 
 The MCEM procedure described in [this report](http://rpubs.com/franciscorichter/230616) has a strong potential to be an efficient and general approach, however, as an approximation, it has some pros and cons which are important to analyze. 
