@@ -8,7 +8,7 @@ On this project we build a general framework, aiming to have a better understand
 
 * We can re-write the complex stochastic differential equations of macro-evolution dynamics as a combination of coupled [GLMs](https://github.com/franciscorichter/Images/blob/master/Report_FranciscoRichter.pdf). 
 * The fact that we typically does not observe extinct species is treated as a missing data problem, using an [EM algorithm](http://rpubs.com/franciscorichter/230616) to study it.
-* Since the conditional expectation needed on the E-step is really hard to be calculated (if not impossible) we approximate it, using a Monte Carlo approach.
-* The Monte Carlo sampling comes from an efficient but approximated sampling method, so an [importance sampling](http://rpubs.com/franciscorichter/231493) implementation would eventually help.
+* Since the conditional expectation needed on the E-step is really hard to be calculated (if not impossible) we approximate it, using a [Monte Carlo](http://rpubs.com/franciscorichter/231493) approach.
+* The Monte Carlo sampling comes from an efficient but approximated sampling method, so an [importance sampling](http://rpubs.com/franciscorichter/247263) implementation would eventually help.
 
 
