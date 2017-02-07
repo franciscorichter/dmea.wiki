@@ -1,1 +1,1 @@
-This page will contain results on trees comparison soon..
+This page will contain results on trees comparison [soon](http://rpubs.com/franciscorichter/247988)..
