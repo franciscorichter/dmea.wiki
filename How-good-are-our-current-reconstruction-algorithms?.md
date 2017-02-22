@@ -1,0 +1,3 @@
+We are interested on understand the accuracy of the reconstruction algorithms. For that we reconstruct n trees and calculate the ltt stastistic in relation with the real tree. 
+
+report on that coming soon...
