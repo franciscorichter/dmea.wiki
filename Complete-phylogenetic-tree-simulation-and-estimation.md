@@ -74,3 +74,8 @@ For more results please see the tables on ![this report](https://github.com/fran
 
 
 https://github.com/franciscorichter/Images/blob/master/Report_FranciscoRichter.pdf
+
+For updated simulations at 27th feb 2017 please see 
+
+1. [For 100 simulations and almost all parameters and crown time](http://rpubs.com/franciscorichter/254056)
+2. [For 10000 simulations and crown time 15 and all parameters](http://rpubs.com/franciscorichter/253675)
