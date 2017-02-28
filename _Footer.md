@@ -1,1 +1,1 @@
-f.richter@rug.nl
+Joint work with Rampal Etienne and Ernst Wit. 
