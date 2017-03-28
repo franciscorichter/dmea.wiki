@@ -4,4 +4,4 @@ Two answer this research question we will initially use 2 approaches:
 
 
 
-* Observe it numerically with dmea approach 
+* [This exercise](http://rpubs.com/franciscorichter/262967) suggests that at least for mu=0.1 and mu=0.2 there should not be so much improvement doing it.
