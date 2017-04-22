@@ -1,7 +1,4 @@
-![](https://www.slideshare.net/slideshow/embed_code/key/8MVKmrwYECUvbF)
-
-
-
+![](https://github.com/franciscorichter/Images/blob/master/pizarra2.png)
 
 # Towards a very general mathematical framework to discover the drivers of biodiversity 
 
@@ -13,4 +10,3 @@ On this project we build a general framework, aiming to have a better understand
 * Since the conditional expectation needed on the E-step is really hard to be calculated (if not impossible) we approximate it, using a [Monte Carlo](http://rpubs.com/franciscorichter/230616) approach.
 * The Monte Carlo sampling comes from an efficient but approximated sampling method, so an [Importance sampling](https://github.com/franciscorichter/dmea/wiki/Importance-sampling) implementation would eventually help.
 
-![](https://github.com/franciscorichter/Images/blob/master/pizarra2.png)
