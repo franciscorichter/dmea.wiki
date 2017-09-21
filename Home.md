@@ -1,6 +1,6 @@
 ![](https://github.com/franciscorichter/Images/blob/master/pizarra2.png)
 
-# Towards a very general mathematical framework to discover the drivers of biodiversity 
+# Towards a general mathematical framework to study the diversification of species. 
 
 
 On this project we build a general framework, aiming to have a better understanding of how macro-evolution works. To do that we consider the following tools:
