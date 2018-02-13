@@ -2,5 +2,5 @@ Given [this results](http://rpubs.com/franciscorichter/247053), we have that for
 
 Todo: 
 
-1. comparison with more parameters?
+1. (comparison with more parameters?) Create a chart. 
 2. comparison with computing times on DDD
